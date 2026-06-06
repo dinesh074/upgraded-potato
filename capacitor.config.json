@@ -1,0 +1,16 @@
+{
+  "appId": "com.convoy.app",
+  "appName": "Convoy",
+  "webDir": "mobile/www",
+  "server": {
+    "url": "https://app.convoy.example",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#0f172a"
+  },
+  "ios": {
+    "backgroundColor": "#0f172a"
+  }
+}
+
